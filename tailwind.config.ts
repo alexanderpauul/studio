@@ -8,10 +8,16 @@ export default {
     './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    container: {
+      center: true,
+      screens: {
+        "2xl": "1400px",
+      },
+    },
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['Arial', 'Helvetica', 'sans-serif'],
+        headline: ['Arial', 'Helvetica', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
